@@ -1,7 +1,3 @@
-![Page Flow Diagram](https://github.com/sushil-thasale/blog-builder/blob/master/public/project-images/Page-Flow.png)
-
-##
-
 ![](https://github.com/sushil-thasale/blog-builder/blob/master/public/project-images/Screenshot-1.png)
 
 ##
